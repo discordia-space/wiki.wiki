@@ -1,2 +1,1 @@
-
-2
+https://github.com/discordia-space/wiki/wiki/Assistant
