@@ -1,1 +1,0 @@
-# [Assistant](https://github.com/discordia-space/wiki/wiki/Assistant)
