@@ -1,4 +1,7 @@
 <p><h1 align="center">Медицина.</h1></p>
+<hr>
+<p><h2 align="center">Хирургия <a href="https://github.com/discordia-space/wiki/wiki/Guide-to-Surgery_ru"> здесь.</a></h2></p>
+<hr>
 <p>
 <strong>Основной инструментарий:</strong>
 <ul>
