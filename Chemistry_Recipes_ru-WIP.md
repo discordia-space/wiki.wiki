@@ -1,6 +1,12 @@
+<p>
+<ul>
+<li><a href="#Лек">Лекарственные препараты</a></li>
+<li><a href="#Пр">Прочие рецепты</a></li>
+</ul>
+</p>
 <table align="center" width="100%" cellpadding="5">
 <tr>
-<th colspan="3" height="75">Лекарственные препараты</th>
+<th colspan="3" height="75"> <a name="Лек"></a>Лекарственные препараты</th>
 </tr>
 <tr>
 <th>Alkysine</th>
@@ -146,5 +152,168 @@
 <th>Metylphenidate</th>
 <th>1u MindBreaker Toxin + 1u Lithium</th>
 <th>Препарат помогает сконцентрироваться. Часто используется при СДВГ.</th>
+</tr>
+<tr>
+<th colspan="3" height="75"><a name="Пр"></a>Прочие рецепты</th>
+</tr>
+<tr>
+<th>AzoSurfant</th>
+<th>1u Hydrazine + 2u Carbon + 1u Sulfuric Acid</th>
+<th>При смешивании с водой создает пену. Может использоваться со СпейсКлинером, или некоторыми другими жидкостями...</th>
+</tr>
+<tr>
+<th>Cloral Hydrate</th>
+<th>1u Ethanol + 3u Hydrochloric Acid +1u Water</th>
+<th>Мощный седативный препарат, вызывающий состояние близкое к глубокому сну. Может быть смертельно в больших дозах. Можно смешать с Soporific для создания анестезии.</th>
+</tr>
+<tr>
+<th>Cryptobiolin</th>
+<th>1u Potassium + 1u Aceton + 1u Sugar</th>
+<th>Важный компонент для создания Spaceacillin. Сам по себе вызывает головокружение и дезориентацию</th>
+</tr>
+<tr>
+<th>Dyethilamine</th>
+<th>1u Ammonia + 1u Ethanol</th>
+<th>Замечательное удобрение.</th>
+</tr>
+<tr>
+<th>EMP</th>
+<th>1u Uranium + 1u Iron</th>
+<th><em>При смешивании </em> создает мощный электромагнитный импульс, выводящий из стоя всю электронику, протезы, искусственные внутренние органы etc.</th>
+</tr>
+<tr>
+<th>Explosion</th>
+<th>1u Potassium + 1u Water</th>
+<th>Взрывается <em>при смешивании</em>. Смешаете больше — сильнее взрыв. Наносит серьезный урон даже в минимальном количестве.</th>
+</tr>
+<tr>
+<th>Flash Powder</th>
+<th>1u Sulphur + 1u Potassium +1u Aliminium</th>
+<th><em>В момент смешивания</em> создает яркую вспышку и громкий хлопок.</th>
+</tr>
+<tr>
+<th>Foaming Agent</th>
+<th>1u Lithium + 1u Hydrazine</th>
+<th>Создает пену, которая может потребоваться для создания "гранат-с-металлической-пеной".</th>
+</tr>
+<tr>
+<th>Glycerol</th>
+<th>3u Corn Oil + 1u Sulphuric Acid</th>
+<th>Используется в некоторых реакциях.</th>
+</tr>
+<tr>
+<th>Hair Remover</th>
+<th>1u Radium + 1u Potassium + 1u Hydrochloric Acid</th>
+<th>Удаляет волосы. <em>ВСЕ.</em></th>
+</tr>
+<tr>
+<th>Impedrezene</th>
+<th>1u Mercury + 1u Acetone +1u Sugar</th>
+<th>Наркотическое вещество. Замедляет функции клеток мозга, препятствуя любой умственной деятельности. Наносит колоссальный урон мозгу, вызывает потерю ориентации, повышает слюноотделение. </th>
+</tr>
+<tr>
+<th>Lexorin</th>
+<th>1u Phoron + 1u Hydrazine + 1u Ammonia</th>
+<th>При попадании в организм моментально останавливает все дыхательные процессы и вызывает повреждение тканей. В больших дозах — смертелен, вызывает крайне скоропостижную кончину того, кто подвергся воздействию этого вещества.</th>
+</tr>
+<tr>
+<th>Lipozine</th>
+<th>1u Salt + 1u Ethanol + 1u Radium</th>
+<th>Вызывает потерю веса, понижает сатурацию. В редких случаях может быть смертелен.</th>
+</tr>
+<tr>
+<th>Luminol</th>
+<th>2u Hydrazine + 2u Carbon + 2u Ammonia</th>
+<th>Выявляет следы крови. Полезное вещество для Инспектора</th>
+</tr>
+<tr>
+<th>Metal Foam</th>
+<th>3u Iron/Aluminium + 1u Foaming Agent + 1u Polytrinic Acid</th>
+<th><em>При смешивании</em> создает металлическую пену, легкую и не очень прочную, но достаточную для того, чтобы заделать, например, дыры в обшивке.</th>
+</tr>
+<tr>
+<th>MindBreaker Toxin</th>
+<th>1u Silicon + 1u Hydrazine + 1u Dylovene</th>
+<th>Наркотическое вещество, также известное как ЛСД. Вызывает галлюцинации.</th>
+</tr>
+<tr>
+<th>Napalm</th>
+<th>1u Phoron + 1u Aluminium + 1u Sulphuric Acid</th>
+<th><em>При смешивании</em> возгорается, создавая мощный очаг огня.</th>
+</tr>
+<tr>
+<th>Nitroglycerin</th>
+<th>1u Glycerol + 1u Polytrinic Acid + 1u Sulphuric Acid</th>
+<th><em>При смешивании</em> создает сильный взрыв.</th>
+</tr>
+<tr>
+<th>Plan-B-Gone</th>
+<th>1u Toxin + 5u Water</th>
+<th>Мощный гербицид. Может быть полезен Садовникам.</th>
+</tr>
+<tr>
+<th>Polytrinic Acid</th>
+<th>1u Potassium + 1u Sulphuric Acid + 1u Hydrochloric Acid</th>
+<th>Очень опасная, ядовитая кислота, уничтожающая любую органику, на которую попадет.</th>
+</tr>
+<tr>
+<th>Potassium Chloride</th>
+<th>1u Potassium + 1u Sodium Chloride</th>
+<th>Вещество, останавливающее сердечную мышцу при вводе в нее.</th>
+</tr>
+<tr>
+<th>Potassium Chlorophoride</th>
+<th>1u Potassium Chlodire + 1u Phoron +1u Chloral Hydrate</th>
+<th>Специальный препарат для остановки сердца, используемый в хирургии.</th>
+</tr>
+<tr>
+<th>Soporific</th>
+<th>1u Chloral Hydrate + 4u Sugar</th>
+<th>Мягкий седативный препарат, требуется время, чтобы он начал действовать.</th>
+</tr>
+<tr>
+<th>Silicate</th>
+<th>1u Aluminium + 1u Silicon + 1u Acetone</th>
+<th>Используется для укрепления оконных стекол.</th>
+</tr>
+<tr>
+<th>Smoke</th>
+<th>1u Potassium + 1u Sugar + 1u Phosphorus</th>
+<th><em>При смешивании </em> создает дым. Можно также добавлять различные примеси, и тогда дым получит их свойства.</th>
+</tr>
+<tr>
+<th>Sodium Chloride</th>
+<th>1u Sodium + 1u Hydrochloric Acid</th>
+<th>Соль? Поваренная соль.</th>
+</tr>
+<tr>
+<th>Space Cleaner</th>
+<th>1u Water + 1u Ammonia</th>
+<th>Широко распространенное чистящее средство.</th>
+</tr>
+<tr>
+<th>Space Drugs</th>
+<th>1u Mercury + 1u Sugar + 1u Lithium</th>
+<th>Дешевое наркотическое вещество с рядом эффектов типа потери равновесия, галлюцинирования, конвульсиями, хихиканьем...</th>
+</tr>
+<tr>
+<th>Space Lube</th>
+<th>1u Water + 1u Silicon +1u Acetone</th>
+<th>Смазка. Может сделать пол очень скользким...</th>
+</tr>
+<tr>
+<th>Sterilizine</th>
+<th>1u Ethanol + 1u Dylovene + 1u Hydrochloric Acid</th>
+<th>Стерилизует раны, эффективно удаляет кровь. Может служить заменой медицинской мази.</th>
+</tr>
+<tr>
+<th>Synthmeat</th>
+<th>1u Blood + 1u Clonexadone</th>
+<th>Синтетическая плоть. Может быть использована для создания внутренних органов/конечностей. Или можете поджарить ее...</th>
+</tr>
+<tr>
+<th>Thermite</th>
+<th>1u Iron + 1u Aluminium + 1u Acetone</th>
+<th>Вещество, которое становится чудовищно горячим, если его поджечь, расплавляя ВСЕ.</th>
 </tr>
 </table>
