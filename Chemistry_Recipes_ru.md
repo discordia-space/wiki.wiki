@@ -169,7 +169,7 @@
 <tr>
 <th>Cryptobiolin</th>
 <th>1u Potassium + 1u Aceton + 1u Sugar</th>
-<th>Важный компонент для создания Spaceacillin. Сам по себе вызывает головокружение и дезориентацию</th>
+<th>Важный компонент для создания Spaceacillin. Сам по себе вызывает головокружение и дезориентацию.</th>
 </tr>
 <tr>
 <th>Dyethilamine</th>
@@ -224,7 +224,7 @@
 <tr>
 <th>Luminol</th>
 <th>2u Hydrazine + 2u Carbon + 2u Ammonia</th>
-<th>Выявляет следы крови. Полезное вещество для Инспектора</th>
+<th>Выявляет следы крови. Полезное вещество для Инспектора.</th>
 </tr>
 <tr>
 <th>Metal Foam</th>
