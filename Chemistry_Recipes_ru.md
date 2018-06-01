@@ -25,7 +25,7 @@
 </tr>
 <tr>
 <th>Bicardine</th>
-<th>1u Inaprovaline + 1u Carbon </th>
+<th>1u Inaprovaline + 1u Blattedin </th>
 <th>Лечит физический урон. Используется для исцеления большинства ранений. Останавливает любое кровотечение, кроме внутреннего.</th>
 </tr>
 <tr>
